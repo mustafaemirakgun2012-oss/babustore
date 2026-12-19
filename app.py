@@ -18,6 +18,7 @@ os.makedirs("/data", exist_ok=True)
 CONFIG_PATH = os.path.join(BASE_DIR, 'config.json')
 STATIC_DIR = os.path.join(BASE_DIR, 'static')
 os.makedirs(STATIC_DIR, exist_ok=True)
+
 DEFAULT_CONFIG = {
     "server_url":"https://pubgkeyloginxsystem.pythonanywhere.com/connect",
     "admin_user":"Emirbaba", "admin_pass":"121212",
